@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wiki-wcwf2x.pulaucuan.online/sitemap.xml
